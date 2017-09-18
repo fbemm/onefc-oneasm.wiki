@@ -1,4 +1,4 @@
-# Assembly Command Snippets
+# Assembly
 
 ## minimap
 
@@ -16,7 +16,7 @@ _Real time: 63.362 sec; CPU: 62.930 sec_
 
 `awk '/^S/{print ">""\n"}' ONTmin.gfa | fold > ONTmin_IT0.fasta`
 
-# Polishing Command Snippets
+#Long Read Polishing
 
 ## minimap (reads2genome IT1)
 
@@ -53,3 +53,15 @@ _Real time: 65.045 sec; CPU: 198.059 sec_
 `racon -t 4 ont.fastq ONTmin_IT2.paf ONTmin_IT2.fasta ONTmin_IT3.fasta`
 
 _Real time: 15444 sec;_
+
+# Short Read Polishing
+
+`perlprinseq-lite.pl -fastq il_P1.fq -fastq2 il_P2.fq -min_len 100 -trim_qual_right 38 -min_qual_mean 38 -out_good il_trimmed`
+
+## BWA indexing & mapping
+
+`bwa index ONTmin_IT3.fasta`
+
+`bwa mem -t 8 ONTmin_IT3.fasta il_trimmed_1.fastq il_trimmed_2.fastq | samtools view -@ 8 -bhS | samtools sort -@ 8 > ONTmin_IT3.bam`
+
+`java -Xmx16G -jar pilon-1.22.jar --genome ONTmin_IT3.fasta --frags ONTmin_IT3.bam --fix snps --output ONTmin_IT4`
