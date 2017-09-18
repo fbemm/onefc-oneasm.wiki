@@ -60,6 +60,8 @@ _Real time: 15444 sec;_
 
 ## BWA indexing & mapping
 
+# Read trimming
+
 `bwa index ONTmin_IT3.fasta`
 
 `bwa mem -t 8 ONTmin_IT3.fasta il_trimmed_1.fastq il_trimmed_2.fastq | samtools view -@ 8 -bhS | samtools sort -@ 8 > ONTmin_IT3.bam`
