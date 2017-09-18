@@ -18,32 +18,38 @@ _Real time: 63.362 sec; CPU: 62.930 sec_
 
 # Polishing Command Snippets
 
-## minimap (reads2genome)
+## minimap (reads2genome IT1)
 
 `minimap ONTmin_IT0.fasta ont.fastq > ONTmin_IT0.paf`
  
 _Real time: 68.842 sec; CPU: 208.186 sec_
  
 ## racon (IT1)
-racon -t 4 ont.fastq ONTmin_IT0.paf ONTmin_IT0.fasta ONTmin_IT1.fasta
 
-21:20:05 – 1:59:34
- 
-Mapping with minimap 2x
-minimap KBS_X220_alb_1d_108_all.minimap.racon1.fasta KBS_X220_alb_1d_108_all.fastq  >KBS_X220_alb_1d_108_all.minimap.mapping2.paf
+`racon -t 4 ont.fastq ONTmin_IT0.paf ONTmin_IT0.fasta ONTmin_IT1.fasta`
 
-Real time: 68.370 sec; CPU: 206.952 sec
- 
-Racon 2x
-racon -t 4 KBS_X220_alb_1d_108_all.fastq KBS_X220_alb_1d_108_all.minimap.mapping2.paf KBS_X220_alb_1d_108_all.minimap.racon1.fasta KBS_X220_alb_1d_108_all.minimap.racon2.fasta
- 
-04:19:59 - 08:50:20
- 
-minimap 3x
-minimap KBS_X220_alb_1d_108_all.minimap.racon2.fasta KBS_X220_alb_1d_108_all.fastq  >KBS_X220_alb_1d_108_all.minimap.mapping3.paf
+_Real time: 16769 sec;_
 
-Real time: 65.045 sec; CPU: 198.059 sec
- 
-Racon 3x 
-racon -t 4 KBS_X220_alb_1d_108_all.fastq KBS_X220_alb_1d_108_all.minimap.mapping3.paf KBS_X220_alb_1d_108_all.minimap.racon2.fasta KBS_X220_alb_1d_108_all.minimap.racon3.fasta
+## minimap (reads2genome IT2)
 
+`minimap ONTmin_IT1.fasta ont.fastq > ONTmin_IT1.paf`
+
+_Real time: 68.370 sec; CPU: 206.952 sec_
+ 
+## racon (IT2)
+
+`racon -t 4 ont.fastq ONTmin_IT1.paf ONTmin_IT1.fasta ONTmin_IT2.fasta`
+
+_Real time: 16279 sec;_
+ 
+## minimap (reads2genome IT3)
+
+`minimap ONTmin_IT2.fasta ont.fastq > ONTmin_IT2.paf`
+
+_Real time: 65.045 sec; CPU: 198.059 sec_
+ 
+## racon (IT3)
+
+`racon -t 4 ont.fastq ONTmin_IT2.paf ONTmin_IT2.fasta ONTmin_IT3.fasta`
+
+_Real time: 15444 sec;_
