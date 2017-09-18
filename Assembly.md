@@ -56,11 +56,11 @@ _Real time: 15444 sec;_
 
 # Short Read Polishing
 
+## Read trimming
+
 `perlprinseq-lite.pl -fastq il_P1.fq -fastq2 il_P2.fq -min_len 100 -trim_qual_right 38 -min_qual_mean 38 -out_good il_trimmed`
 
 ## BWA indexing & mapping
-
-# Read trimming
 
 `bwa index ONTmin_IT3.fasta`
 
