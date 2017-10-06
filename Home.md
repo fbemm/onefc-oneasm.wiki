@@ -1,4 +1,4 @@
-# Simple code snippets and data for the One Flowcell - One Assembly Study
+# One Flowcell - One Assembly Study
 
 ## Computing Resources
 
