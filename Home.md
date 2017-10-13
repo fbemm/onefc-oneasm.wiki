@@ -1,12 +1,11 @@
 # One Flowcell - One Assembly Study
 
-## Computing Resources
+**See the following Wiki pages for code snippets and further data**
 
-  * Model Name:			MacBook Pro
-  * Model Identifier:		MacBookPro13,3
-  * Processor Name:		Intel Core i7
-  * Processor Speed:		2.9 GHz
-  * Number of Processors:	1
-  * Total Number of Cores:	4
-  * Memory:			16 GB
+[Computing Resources](https://github.com/fbemm/onefc-oneasm/wiki/Computing-Resources)
+
+[Genome Assembly Workflow](https://github.com/fbemm/onefc-oneasm/wiki/Genome-Assembly)
+
+[Assembly Validation Workflow](https://github.com/fbemm/onefc-oneasm/wiki/Assembly-Validation)
+
   
