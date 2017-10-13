@@ -1,5 +1,3 @@
-## Computing Resources
-
   * Model Name:			MacBook Pro
   * Model Identifier:		MacBookPro13,3
   * Processor Name:		Intel Core i7
