@@ -1,4 +1,4 @@
-## Software Package
+## Software Packages
 
 [minimap - long read mapper](https://github.com/lh3/minimap)
 
