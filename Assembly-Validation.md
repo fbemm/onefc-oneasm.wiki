@@ -11,7 +11,7 @@
 # Variant calling (bwa, samtools, freebayes)
 
 ## Genome Indexing (bwa)
-'bwa index ONTmin_IT3.fasta'
+`bwa index ONTmin_IT3.fasta`
 
 ## Read Mapping (bwa, samtools)
 `bwa mem -t 4 ONTmin_IT3.fasta il_trimmed_1.fastq il_trimmed_2.fastq | samtools view -bS | samtools sort -T tmp_ONTmin_IT3.fasta -@ 4 > ONTmin_IT3.fasta.bam`
@@ -23,6 +23,6 @@
 `freebayes -C 1 -0 -O -q 20 -z 0.10 -E 0 -X -u -p 2 -b ONTmin_IT3.fasta.bam -v ONTmin_IT3.fasta.vcf -f ONTmin_IT3.fasta`
 
 ## SNP Extraction
-'vcfstats ONTmin_IT3.fasta.vcf > ONTmin_IT3.fasta.vcf.snps'
+`vcfstats ONTmin_IT3.fasta.vcf > ONTmin_IT3.fasta.vcf.snps`
 
 ## Quality Calculation
