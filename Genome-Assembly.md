@@ -1,8 +1,11 @@
 ## Software Packages
 
 [miniasm - long read assembler](https://github.com/lh3/miniasm)
+
 [minimap - long read mapper](https://github.com/lh3/minimap)
+
 [racon - long read consensus caller](https://github.com/isovic/racon)
+
 [pilon - short read consensus caller](https://github.com/broadinstitute/pilon/wiki)
 
 ## minimap
