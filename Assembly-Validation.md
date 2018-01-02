@@ -37,6 +37,6 @@
 
 `BG=$(grep "^COV" ONTmin_IT4.fasta.bam.stats | cut -f4 | paste -sd + | bc)`
 
-## Calculate Quality 
+## Calculate SNP-based Assembly Quality 
 
 `echo -10*(l($CNT/$BG)/l(10)) | bc -l`
