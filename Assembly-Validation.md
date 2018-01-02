@@ -20,9 +20,23 @@
 `samtools index ONTmin_IT3.fasta.bam` 
 
 ## Variant Calling (freebayes)
+
 `freebayes -C 1 -0 -O -q 20 -z 0.10 -E 0 -X -u -p 2 -b ONTmin_IT3.fasta.bam -v ONTmin_IT3.fasta.vcf -f ONTmin_IT3.fasta`
 
-## SNP Extraction
+# Quality Calculation
+
+## SNP Extraction & Counting
+ 
 `vcfstats ONTmin_IT3.fasta.vcf > ONTmin_IT3.fasta.vcf.snps`
 
-## Quality Calculation
+`CNT=$(grep -v "^#" ONTmin_IT3.fasta.vcf.snps | wc -l)`
+
+## Effective Genome Size Estimation
+
+`samtools stats ONTmin_IT3.fasta.bam > ONTmin_IT3.fasta.bam.stats`
+
+`BG=$(grep "^COV" ONTmin_IT4.fasta.bam.stats | cut -f4 | paste -sd + | bc)`
+
+## Calculate Quality 
+
+`echo -10*(l($CNT/$BG)/l(10)) | bc -l`
