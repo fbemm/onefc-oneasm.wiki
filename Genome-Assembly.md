@@ -1,3 +1,11 @@
+## Software Package
+
+[minimap - long read mapper](https://github.com/lh3/minimap)
+
+[racon - long read consensus caller](https://github.com/isovic/racon)
+
+[pilon - short read consensus caller](https://github.com/broadinstitute/pilon/wiki)
+
 ## minimap
 
 `minimap -Sw5 -L100 -m0 -t8 ont.fastq ont.fastq | gzip -1 > ont.paf.gz`
