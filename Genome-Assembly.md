@@ -1,4 +1,4 @@
-## Software Packages
+# Software Packages
 
 [miniasm - long read assembler](https://github.com/lh3/miniasm)
 
@@ -7,6 +7,8 @@
 [racon - long read consensus caller](https://github.com/isovic/racon)
 
 [pilon - short read consensus caller](https://github.com/broadinstitute/pilon/wiki)
+
+# Genome Assembly
 
 ## Raw read overlap detection (minimap)
 
@@ -24,7 +26,7 @@ _Real time: 63.362 sec; CPU: 62.930 sec_
 
 `awk '/^S/{print ">""\n"}' ONTmin.gfa | fold > ONTmin_IT0.fasta`
 
-#Long Read Polishing
+# Long Read Polishing
 
 ## minimap (reads2genome IT1)
 
