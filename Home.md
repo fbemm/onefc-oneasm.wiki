@@ -1,7 +1,7 @@
 [Computing Resources](https://github.com/fbemm/onefc-oneasm/wiki/Computing-Resources)
 
-[Genome Assembly Workflow](https://github.com/fbemm/onefc-oneasm/wiki/Genome-Assembly)
+[Assembly Workflow](https://github.com/fbemm/onefc-oneasm/wiki/Assembly-Generation)
 
-[Genome Assembly Validation Workflow](https://github.com/fbemm/onefc-oneasm/wiki/Genome-Assembly-Validation)
+[Validation Workflow](https://github.com/fbemm/onefc-oneasm/wiki/Assembly-Validation)
 
   
